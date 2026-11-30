@@ -27,6 +27,11 @@
 - **Дизайн и хостинг:** Figma, GitHub, GitHub Pages
 
 ---
+## **Установка и запуск**
+1. Склонируйте репозиторий на компьютер или скачайте архив с файлами проекта (`index.html`, `style.css`, `app.js`):
+   ```bash
+   git clone [https://github.com/zentyks/web-project1.git](https://github.com/zentyks/web-project1.git)
+   cd web-project1
 
 ## Структура проекта
 ```text
