@@ -1,58 +1,84 @@
 * {
   box-sizing: border-box;
-  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-  background: #f5f5f5;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  display: flex;
+  justify-content: center;
   padding: 40px 15px;
-  margin: 0;
 }
 
 .container {
-  max-width: 500px;
+  background: #ffffff;
   width: 100%;
-  margin: 0 auto;
-  background: #fff;
-  padding: 20px;
-  border-radius: 8px;
+  max-width: 500px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
 h1 {
-  margin-top: 0;
-  font-size: 22px;
+  text-align: left;
+  margin-bottom: 20px;
+  color: #333333;
 }
 
-form {
+.todo-form {
   display: flex;
-  gap: 8px;
-  margin-bottom: 16px;
+  gap: 10px;
+  margin-bottom: 10px;
 }
 
-input[type="text"] {
+.todo-form input {
   flex: 1;
-  min-width: 0;
-  padding: 10px 12px;
-  border: 1px solid #ccc;
+  padding: 10px;
+  border: 1px solid #cccccc;
   border-radius: 5px;
-  font-size: 15px;
+  font-size: 16px;
 }
 
-button {
-  padding: 10px 14px;
+.todo-form button {
+  padding: 10px 18px;
+  background-color: #6c5ce7;
+  color: #ffffff;
   border: none;
   border-radius: 5px;
-  background: #4f46e5;
-  color: #fff;
+  font-size: 16px;
   cursor: pointer;
-  font-size: 14px;
-  flex-shrink: 0;
+}
+
+.todo-form button:hover {
+  background-color: #5a4bd1;
+}
+
+.workout-btn {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  background-color: #f3f1ff;
+  color: #6c5ce7;
+  border: 1px solid #d6d0ff;
+  border-radius: 5px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.workout-btn:hover {
+  background-color: #e8e4ff;
+}
+
+.workout-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
 }
 
 ul {
   list-style: none;
-  padding: 0;
-  margin: 0;
 }
 
 li {
@@ -60,55 +86,42 @@ li {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  padding: 10px 0;
-  border-bottom: 1px solid #eee;
-}
-
-li label {
-  display: flex;
-  align-items: flex-start;
-  gap: 8px;
-  flex: 1;
-  min-width: 0;
-}
-
-li span {
+  padding: 10px;
+  border-bottom: 1px solid #eeeeee;
   word-break: break-word;
 }
 
-.done {
+.task-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+
+.completed {
   text-decoration: line-through;
-  color: #888;
+  color: #888888;
 }
 
 .delete-btn {
-  background: #ef4444;
+  background-color: #e53935;
+  color: #ffffff;
+  border: none;
   padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
 }
 
-/* Адаптация под телефон */
+.delete-btn:hover {
+  background-color: #d32f2f;
+}
+
 @media (max-width: 500px) {
-  body {
-    padding: 16px 10px;
-  }
-
-  .container {
-    padding: 16px;
-  }
-
-  h1 {
-    font-size: 20px;
-  }
-
-  form {
+  .todo-form {
     flex-direction: column;
   }
 
-  form button {
+  .todo-form button {
     width: 100%;
-  }
-
-  li {
-    align-items: flex-start;
   }
 }
