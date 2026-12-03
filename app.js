@@ -20,8 +20,7 @@ async function loadWorkoutPlan() {
 
     data.results.forEach((item) => {
       const exerciseName =
-        item.translations?.find((t) => t.language === 2)?.name ||
-        item.translations?.[0]?.name;
+        item.translations?.find((t) => t.language === 2)?.name
 
       if (exerciseName) {
         todos.unshift({
