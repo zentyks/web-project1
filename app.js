@@ -36,7 +36,7 @@ async function loadWorkoutPlan() {
     alert("Failed to load workout plan from API.");
   } finally {
     workoutBtn.disabled = false;
-    workoutBtn.textContent = "Generate Workout (API)";
+    workoutBtn.textContent = "Generate Workout";
   }
 }
 
